@@ -11,6 +11,8 @@ public class PengunjungCafe19 {
         daftarPengunjung("Ali", "Budi", "Citra");
         daftarPengunjung("Andi");
         daftarPengunjung("Doni", "Eti", "Fahmi", "Galih");
-        daftarPengunjung();
+
+        String[] tamu = {"Ali", "Budi", "Citra"};            // <<< tambahan Q2b
+        daftarPengunjung(tamu);
     }
 }
