@@ -35,11 +35,20 @@ public class HitungBalok19 {
         vol = hitungVolume(t, p, l);
         System.out.println("Volume balok adalah " + vol);
 
-        System.out.println("Balok 1: Luas permukaan = " + hitungLuasPermukaanBalok(4, 3, 5) + ", Volume = " + hitungVolume(5, 4, 3));
+        int p1 = 4, l1 = 3, t1 = 5;
+        int luasPermukaan1 = 2 * ((p1 * l1) + (p1 * t1) + (l1 * t1));
+        int volume1 = p1 * l1 * t1;
+        System.out.println("Balok 1: Luas permukaan = " + luasPermukaan1 + ", Volume = " + volume1);
 
-        System.out.println("Balok 2: Luas permukaan = " + hitungLuasPermukaanBalok(6, 2, 4) + ", Volume = " + hitungVolume(4, 6, 2));
+        int p2 = 6, l2 = 2, t2 = 4;
+        int luasPermukaan2 = 2 * ((p2 * l2) + (p2 * t2) + (l2 * t2));
+        int volume2 = p2 * l2 * t2;
+        System.out.println("Balok 2: Luas permukaan = " + luasPermukaan2 + ", Volume = " + volume2);
 
-        System.out.println("Balok 3: Luas permukaan = " + hitungLuasPermukaanBalok(10, 5, 3) + ", Volume = " + hitungVolume(3, 10, 5));
+        int p3 = 10, l3 = 5, t3 = 3;
+        int luasPermukaan3 = 2 * ((p3 * l3) + (p3 * t3) + (l3 * t3));
+        int volume3 = p3 * l3 * t3;
+        System.out.println("Balok 3: Luas permukaan = " + luasPermukaan3 + ", Volume = " + volume3);
 
         input.close();
     }
