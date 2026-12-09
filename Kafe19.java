@@ -1,4 +1,7 @@
 public class Kafe19 {
+    public static int jumlahMenu() {
+        return 6;
+    }
     public static void Menu() {
         System.out.println("==== MENU RESTO KAFE ====");
         System.out.println("1. Kopi Hitam - Rp 15,000");
@@ -12,5 +15,6 @@ public class Kafe19 {
     }
     public static void main(String[] args) {
         Menu();
+        System.out.println("Jumlah menu: " + jumlahMenu());
     }
 }
